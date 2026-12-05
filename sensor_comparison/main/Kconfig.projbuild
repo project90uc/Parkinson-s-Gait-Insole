@@ -1,0 +1,20 @@
+menu "Project90 sensor comparison"
+
+config FSR_SAMPLE_PERIOD_MS
+    int "Target interval between paired samples (milliseconds)"
+    range 5 1000
+    default 20
+    help
+        20 ms = 50 paired samples/s; 10 ms = 100 paired samples/s.
+        Bench-test starting rate, not a validated clinical sampling rate.
+        Actual timing must be checked in the reported dt and overrun counters.
+
+config FSR_AVERAGES
+    int "ADC readings averaged per sensor per pair"
+    range 1 64
+    default 8
+    help
+        Reads alternate sensor 1, sensor 2. More averages increase acquisition
+        time and smooth short events. The original Arduino sketch used 32.
+
+endmenu

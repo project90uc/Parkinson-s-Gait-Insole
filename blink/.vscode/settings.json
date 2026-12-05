@@ -1,6 +1,5 @@
 {
   "C_Cpp.intelliSenseEngine": "default",
-  "idf.extensionActivationMode": "always",
   "cmake.configureOnOpen": false,
   "cmake.configureOnEdit": false,
   "cmake.automaticReconfigure": false,
@@ -19,19 +18,19 @@
       "inheritDefault": "hidden"
     }
   },
-  "idf.openOcdConfigs": [
-    "board/esp32c6-ftdi.cfg"
-  ],
-  "idf.currentSetup": "C:\\esp\\v6.0\\esp-idf",
-  "idf.customExtraVars": {
-    "IDF_TARGET": "esp32c6"
-  },
   "clangd.path": "C:\\Espressif\\tools\\esp-clang\\esp-20.1.1_20250829\\esp-clang\\bin\\clangd.exe",
   "clangd.arguments": [
     "--background-index",
     "--query-driver=**",
-    "--compile-commands-dir=c:\\Users\\mathe\\Documents\\GitHub\\Parkinson-s-Gait-Insole\\blink\\build"
+    "--compile-commands-dir=c:\\Users\\hiish\\OneDrive\\Desktop\\Project90\\Parkinson-s-Gait-Insole\\blink\\build"
   ],
-  "idf.port": "COM6",
+  "idf.currentSetup": "C:\\esp\\v6.0.3\\esp-idf",
+  "idf.openOcdConfigs": [
+    "board/esp32c6-ftdi.cfg"
+  ],
+  "idf.customExtraVars": {
+    "IDF_TARGET": "esp32c6"
+  },
+  "idf.port": "COM9",
   "idf.flashType": "UART"
 }
